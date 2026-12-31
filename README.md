@@ -4,6 +4,11 @@
 
 # Vela Maps
 
+**Vela Lokal** · [Build and test with Android Auto](docs/VELA-LOCAL.md) · [Deutsche Anleitung](docs/VELA-LOKAL-DE.md)
+
+This fork builds a separate app from Vela 0.5.3476 for local testing.
+The release badges and downloads below belong to the upstream project.
+
 **The best of OpenStreetMap and Google Maps, in one app.**
 
 Live traffic, real place data and turn-by-turn navigation, with no Google account, no Play Services and no Google code on your phone.

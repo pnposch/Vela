@@ -32,6 +32,8 @@ PAGES = {
     "PRIVACY.md": "privacy.md",
     "FDROID.md": "fdroid.md",
     "FEATURES.md": "features.md",
+    "docs/VELA-LOCAL.md": "vela-local.md",
+    "docs/VELA-LOKAL-DE.md": "vela-lokal-de.md",
     "docs/ANDROID-AUTO.md": "android-auto.md",
     "docs/keep-updating.md": "keep-updating.md",
     "docs/dpad.md": "dpad.md",
